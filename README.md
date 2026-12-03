@@ -1,6 +1,6 @@
 # SDM Internship — Data Science & Machine Learning Portfolio
 
-A structured collection of weekly hands-on assignments, mathematical foundations, exploratory data analysis, feature engineering experiments, and end-to-end data preprocessing pipelines built during the internship program.
+A structured collection of weekly hands-on assignments, mathematical foundations, exploratory data analysis, feature engineering experiments, data preprocessing pipelines, and supervised machine learning models built during the internship program.
 
 ---
 
@@ -17,14 +17,18 @@ A structured collection of weekly hands-on assignments, mathematical foundations
 
 ```text
 SDM-intern/
-├── starter_notebook.ipynb             # Week 1: Environment & Jupyter setup verification
-├── numpy_pandas_exercises.ipynb       # Week 1: 20 practical NumPy & Pandas exercises
-├── maths_refresher.ipynb              # Week 1: Linear algebra, probability & gradient descent notes
-├── week2_eda.ipynb                    # Week 2: Exploratory Data Analysis (6 charts + insights)
-├── week2_feature_engineering.ipynb    # Week 2: 6 engineered features + Random Forest impact study
-├── week2_data_cleaning.ipynb          # Week 2: End-to-end data cleaning & encoding pipeline
-├── cleaned_kaggle_housing.csv         # Output: Clean, ML-ready dataset exported from Week 2 Task 3
-├── .gitignore                         # Excludes venv/, checkpoints, and archive files
-└── README.md                          # Project documentation and setup guide
+├── starter_notebook.ipynb                  # Week 1: Environment & Jupyter setup verification
+├── numpy_pandas_exercises.ipynb            # Week 1: 20 practical NumPy & Pandas exercises
+├── maths_refresher.ipynb                   # Week 1: Linear algebra, probability & gradient descent notes
+├── week2_eda.ipynb                         # Week 2: Exploratory Data Analysis (6 charts + insights)
+├── week2_feature_engineering.ipynb         # Week 2: 6 engineered features + Random Forest impact study
+├── week2_data_cleaning.ipynb               # Week 2: End-to-end data cleaning & encoding pipeline
+├── cleaned_kaggle_housing.csv              # Output: Clean, ML-ready dataset exported from Week 2 Task 3
+├── week3_model_evaluation.ipynb            # Week 3: Classification metrics, ROC-AUC & confusion matrix
+├── week3_linear_logistic_regression.ipynb  # Week 3: Linear & Logistic Regression with train/test split & tests
+├── week3_tree_models.ipynb                 # Week 3: Decision Tree vs. Random Forest comparison & analysis
+├── .gitignore                              # Excludes venv/, checkpoints, and archive files
+└── README.md                               # Project documentation and setup guide
+
 
 
