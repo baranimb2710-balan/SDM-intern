@@ -1,6 +1,6 @@
 # SDM Internship — Data Science & Machine Learning Portfolio
 
-A structured collection of weekly hands-on assignments, mathematical foundations, exploratory data analysis, feature engineering experiments, data preprocessing pipelines, and supervised machine learning models built during the internship program.
+A structured collection of weekly hands-on assignments, mathematical foundations, exploratory data analysis, feature engineering experiments, data preprocessing pipelines, supervised ML models, an end-to-end predictive modeling mini project, deployment pipelines, and hyperparameter tuning studies built during the internship program.
 
 ---
 
@@ -8,7 +8,7 @@ A structured collection of weekly hands-on assignments, mathematical foundations
 - **Language:** Python 3
 - **Data Manipulation & Math:** NumPy, Pandas
 - **Data Visualization:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-Learn
+- **Machine Learning & Serialization:** Scikit-Learn, Joblib
 - **Environment & Version Control:** Jupyter Notebook, Python Virtual Environment (`venv`), Git & GitHub
 
 ---
@@ -27,8 +27,13 @@ SDM-intern/
 ├── week3_model_evaluation.ipynb            # Week 3: Classification metrics, ROC-AUC & confusion matrix
 ├── week3_linear_logistic_regression.ipynb  # Week 3: Linear & Logistic Regression with train/test split & tests
 ├── week3_tree_models.ipynb                 # Week 3: Decision Tree vs. Random Forest comparison & analysis
+├── week4_mini_project_house_price.ipynb    # Week 4: End-to-end House Price Predictive Model mini project
+├── week4_sklearn_pipeline.ipynb            # Week 4: Scikit-Learn ColumnTransformer Pipeline & joblib serialization
+├── titanic_pipeline.joblib                 # Output: Serialized end-to-end classification pipeline
+├── week4_cv_tuning.ipynb                   # Week 4: 5-Fold Stratified CV & GridSearchCV hyperparameter tuning
 ├── .gitignore                              # Excludes venv/, checkpoints, and archive files
 └── README.md                               # Project documentation and setup guide
+
 
 
 
